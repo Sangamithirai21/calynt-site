@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Calynt — Smarter. Calmer. Unstoppable.</title>
+  <meta name="description" content="Calynt is an AI Revenue Agent that plans content, captures and qualifies leads, auto-books meetings, and shows results in one live dashboard." />
+  <meta property="og:title" content="Calynt — Smarter. Calmer. Unstoppable." />
+  <meta property="og:description" content="Calm intelligence for modern growth. An AI Revenue Agent that turns chaos into predictable pipeline." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://dummyimage.com/1200x630/0C2024/FFFFFF&text=Calynt" />
+  <meta name="theme-color" content="#0C2024" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            calynt: {
+              teal: '#14555D',
+              cyan: '#04A6B6',
+              slate: '#7BA5B0',
+              mist:  '#D9E5E9',
+              charcoal: '#0C2024',
+              white: '#FFFFFF'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Smooth font rendering */
+    html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="bg-calynt-charcoal text-calynt-white selection:bg-calynt-cyan/30 selection:text-calynt-white">
+  <!-- NAV -->
+  <header class="sticky top-0 z-40 backdrop-blur bg-calynt-charcoal/80 border-b border-white/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between">
+      <!-- Logo lockup -->
+      <a href="#" class="flex items-center gap-3 group">
+        <!-- Double-C monogram -->
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"
+             class="text-calynt-cyan group-hover:scale-105 transition">
+          <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2.2" />
+          <path d="M16.5 12a4.5 4.5 0 1 1-4.5-4.5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+        </svg>
+        <span class="font-[600] tracking-wide" style="font-family:Inter,system-ui">Calynt</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm text-white/80">
+        <a href="#how" class="hover:text-white">How it works</a>
+        <a href="#why" class="hover:text-white">Why Calynt</a>
+        <a href="#contact" class="hover:text-white">Contact</a>
+        <a href="#contact" class="inline-flex items-center gap-2 rounded-full bg-calynt-cyan px-4 py-2 font-medium text-calynt-charcoal hover:opacity-90">
+          Get early access
+        </a>
+      </nav>
+      <button id="m" class="md:hidden p-2 rounded hover:bg-white/10" aria-label="Open menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mm" class="md:hidden hidden border-t border-white/10">
+      <div class="px-6 py-3 flex flex-col gap-3 text-white/90">
+        <a href="#how" class="py-2">How it works</a>
+        <a href="#why" class="py-2">Why Calynt</a>
+        <a href="#contact" class="py-2">Contact</a>
+        <a href="#contact" class="py-2 text-calynt-charcoal rounded bg-calynt-cyan text-center font-medium">Get early access</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 pointer-events-none">
+      <!-- subtle flow lines background -->
+      <svg viewBox="0 0 800 400" class="w-full h-full opacity-20">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#04A6B6"/>
+            <stop offset="100%" stop-color="#14555D"/>
+          </linearGradient>
+        </defs>
+        <path d="M-50 300 C150 200 250 350 450 260 S800 220 900 300" stroke="url(#g1)" stroke-width="2" fill="none"/>
+        <path d="M-50 200 C150 100 250 250 450 160 S800 120 900 200" stroke="url(#g1)" stroke-width="1.2" fill="none"/>
+      </svg>
+    </div>
+
+    <div class="relative mx-auto max-w-7xl px-6 py-24 sm:py-28">
+      <div class="max-w-3xl">
+        <div class="flex items-center gap-3">
+          <span class="inline-flex items-center justify-center rounded-full px-3 py-1 text-xs font-medium bg-white/10 text-white/90 border border-white/10">
+            AI Revenue Agent
+          </span>
+        </div>
+        <h1 class="mt-6 text-4xl sm:text-6xl font-[700] leading-tight" style="font-family:Inter">
+          Calm intelligence for modern growth.
+        </h1>
+        <p class="mt-5 text-lg text-white/80" style="font-family:Manrope">
+          Calynt plans content, captures and qualifies leads, auto-books meetings, and shows results in one live dashboard — so you scale without chaos.
+        </p>
+        <p class="mt-3 text-calynt-cyan font-[600]" style="font-family:Manrope">
+          Smarter. Calmer. Unstoppable.
+        </p>
+        <div class="mt-8 flex items-center gap-4">
+          <a href="#contact" class="rounded-lg bg-calynt-cyan text-calynt-charcoal px-5 py-3 font-medium hover:opacity-90">Request a walkthrough</a>
+          <a href="#how" class="text-white/80 hover:text-white">See how it works →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section id="how" class="bg-calynt-teal/10 border-y border-white/10">
+    <div class="mx-auto max-w-7xl px-6 py-16">
+      <h2 class="text-3xl font-[700]" style="font-family:Inter">How Calynt works</h2>
+      <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <!-- Step cards -->
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
+          <div class="text-calynt-cyan font-medium">01</div>
+          <h3 class="mt-2 font-semibold">Plan & Create</h3>
+          <p class="mt-2 text-white/80">30-day calendar + daily posts tuned to your ICP with clear CTAs.</p>
+        </div>
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
+          <div class="text-calynt-cyan font-medium">02</div>
+          <h3 class="mt-2 font-semibold">Capture & Store</h3>
+          <p class="mt-2 text-white/80">Forms/DMs flow into a clean CRM with source tracking.</p>
+        </div>
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
+          <div class="text-calynt-cyan font-medium">03</div>
+          <h3 class="mt-2 font-semibold">Qualify & Score</h3>
+          <p class="mt-2 text-white/80">Short, human messages qualify on budget, timeline, and fit.</p>
+        </div>
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
+          <div class="text-calynt-cyan font-medium">04</div>
+          <h3 class="mt-2 font-semibold">Book & Report</h3>
+          <p class="mt-2 text-white/80">Auto-booking to your calendar + live dashboard for outcomes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section id="why" class="bg-calynt-charcoal">
+    <div class="mx-auto max-w-7xl px-6 py-16">
+      <h2 class="text-3xl font-[700]" style="font-family:Inter">Why Calynt</h2>
+      <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="rounded-xl border border-white/10 p-6">
+          <h3 class="font-semibold">Outcome, not outputs</h3>
+          <p class="mt-2 text-white/80">3× qualified leads in 60 days — content, qualification, booking, and follow-ups handled.</p>
+        </div>
+        <div class="rounded-xl border border-white/10 p-6">
+          <h3 class="font-semibold">Calm by design</h3>
+          <p class="mt-2 text-white/80">No noisy automations. A steady, human-sounding system that earns trust.</p>
+        </div>
+        <div class="rounded-xl border border-white/10 p-6">
+          <h3 class="font-semibold">Plug-in simplicity</h3>
+          <p class="mt-2 text-white/80">Works with Sheets/HubSpot, Calendly, Gmail/WA — your stack, your rules.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="bg-calynt-teal/10 border-t border-white/10">
+    <div class="mx-auto max-w-3xl px-6 py-16">
+      <h2 class="text-3xl font-[700]" style="font-family:Inter">Be first in line</h2>
+      <p class="mt-2 text-white/80">Join the early access list. We’ll reach out with a short walkthrough and next steps.</p>
+      <form name="waitlist" class="mt-6 grid gap-4 sm:grid-cols-3" onsubmit="event.preventDefault(); alert('Thanks! We\'ll be in touch.');">
+        <input required type="text" placeholder="Your name" class="sm:col-span-1 rounded-lg bg-white/5 border border-white/10 px-4 py-3 placeholder-white/50 focus:outline-none focus:ring-2 focus:ring-calynt-cyan">
+        <input required type="email" placeholder="Email" class="sm:col-span-1 rounded-lg bg-white/5 border border-white/10 px-4 py-3 placeholder-white/50 focus:outline-none focus:ring-2 focus:ring-calynt-cyan">
+        <button class="sm:col-span-1 rounded-lg bg-calynt-cyan text-calynt-charcoal font-semibold px-4 py-3 hover:opacity-90">Request access</button>
+      </form>
+      <p class="mt-3 text-xs text-white/60">By submitting, you agree to be contacted about Calynt. No spam.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-6 py-8 text-white/60 text-sm flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div class="flex items-center gap-2">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" class="text-calynt-cyan"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2.2"/><path d="M16.5 12a4.5 4.5 0 1 1-4.5-4.5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
+        <span>Calynt</span>
+      </div>
+      <div>© <span id="y"></span> Calynt. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    // mobile menu toggle
+    document.getElementById('m')?.addEventListener('click', ()=> {
+      document.getElementById('mm')?.classList.toggle('hidden');
+    });
+    // year
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
